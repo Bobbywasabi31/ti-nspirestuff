@@ -13,6 +13,8 @@ Tools for the **TI-Nspire CX II CAS** calculator.
   - `hvac(4).py` — P-T tables, menus sized for the 11-line screen
   - `hvac(5).py` — "HVAC PRO TOOLKIT v5": A2L refrigerant support (R-32, R-454B,
     R-1234yf), superheat/subcooling diagnostics, 2026-standards data
+  - `hvac6.py` — v6, built from `hvac(4).py`: menus split into Calculators and
+    Reference, ladder and refrigerant facts corrected
   - `# HVAC Toolkit for TI-Nspire CX II CAS.py` — standalone full build
 - `myscript/` — `.tns` TI-Nspire document files (binary; open on the calculator
   or in TI-Nspire student/teacher software).
